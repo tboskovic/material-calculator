@@ -28,14 +28,14 @@ export const Results = ({ schema, quality }: ResultsProps) => {
 
   return (
     <Card>
-      <div className="flex items-start justify-between gap-3 pb-3">
+      <div className="flex max-md:flex-col-reverse items-start justify-between gap-3 pb-3">
         <div className="min-w-0">
           <p className="font-display text-lg font-semibold">{t.results}</p>
           <p className="mt-0.5 text-[13px] break-words text-light">
             {schema.name} · {qualityLabel} {t.pieces}
           </p>
         </div>
-        <div className="flex flex-none gap-2">
+        <div className="max-md:w-full justify-end flex flex-none gap-2">
           <Button
             variant="secondary"
             onClick={handleCopy}
