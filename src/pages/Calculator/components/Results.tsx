@@ -22,7 +22,7 @@ export const Results = ({ schema, quality }: ResultsProps) => {
   const total = (amount: number) => formatNum(amount * quality, lang, 2)
 
   const handleCopy = () => {
-    const schemaItems = schema.items.map((item) => `• ${item.name}: ${total(item.amount)} ${units[item.unit]}`)
+    const schemaItems = schema.items.map((item) => `• ${item.name} = ${total(item.amount)} ${units[item.unit]}`)
     copy([`${schema.name} × ${qualityLabel}`, ...schemaItems].join("\n"))
   }
 
