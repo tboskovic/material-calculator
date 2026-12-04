@@ -21,7 +21,7 @@ export const EmptyState = () => {
     <section className="mt-2 flex flex-col gap-7 lg:mx-auto lg:mt-14 lg:max-w-260 lg:flex-row lg:items-center lg:gap-16">
       <div className="flex min-w-0 flex-1 flex-col gap-4.5">
         <div className="relative">
-          <CalculatorIcon className="size-8 text-accent-text absolute left-0" />
+          <CalculatorIcon className="size-8 text-accent-text absolute left-0 md:top-1/2 transform md:-translate-y-1/2" />
           <p className="font-display text-[30px] leading-[1.1] font-semibold tracking-[-0.02em] lg:text-[46px] indent-10">
             {t.emptyTitle}
           </p>

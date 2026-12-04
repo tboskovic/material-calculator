@@ -13,6 +13,7 @@ No account, no sign-in, no backend. Everything is stored in the browser on your 
 - **Serbian and English:** numbers and dates follow the selected language.
 - **Light and dark theme:** follows the system setting until you pick one yourself.
 - **Mobile first:** bottom navigation and bottom sheets on phones, a regular layout and modals on desktop.
+- **Installable app (PWA):** install it from the browser with the *Install app* button (Android/Chrome) to get its own icon and a full-screen window. It works offline and updates itself when a new version is deployed.
 
 ## Tech stack
 
@@ -21,6 +22,7 @@ No account, no sign-in, no backend. Everything is stored in the browser on your 
 - [Tailwind CSS 4](https://tailwindcss.com) for styling
 - [React Router](https://reactrouter.com) for routing
 - `localStorage` for data, read through `useSyncExternalStore` so open pages and other tabs stay in sync
+- [vite-plugin-pwa](https://vite-pwa-org.netlify.app) for the manifest, service worker and offline support
 
 ## Getting started
 
@@ -30,4 +32,15 @@ npm run dev
 ```
 
 Then open the address Vite prints (usually http://localhost:5173).
+
+## PWA
+
+The service worker only runs in the production build, so test the PWA with:
+
+```bash
+npm run build
+npm run preview
+```
+
+Installing only works over HTTPS (or on `localhost`).
 
